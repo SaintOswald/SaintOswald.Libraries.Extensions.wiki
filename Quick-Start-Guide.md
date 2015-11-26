@@ -1,3 +1,5 @@
+[Home](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki) > Quick Start Guide
+
 ## Installation
 
 Install via NuGet Package Manager Console:
