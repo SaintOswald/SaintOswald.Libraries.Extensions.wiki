@@ -1,4 +1,4 @@
-[Home](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki) > Quick Start Guide
+<sub>[Home](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki) > Quick Start Guide</sub>
 
 ## Installation
 
