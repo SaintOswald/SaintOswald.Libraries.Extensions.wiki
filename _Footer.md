@@ -1,1 +1,1 @@
-Copyright © Saint Oswald 2015
+Copyright © 2015, Saint Oswald
