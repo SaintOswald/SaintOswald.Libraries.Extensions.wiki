@@ -5,4 +5,4 @@
 # Table of Contents
 
 * Quick Start Guide
-* License
+* Copyright and License
