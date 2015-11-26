@@ -22,5 +22,5 @@ Make the StringExtensions library available for use:
 * TrimEndWhiteSpaceAndPunctuation()
 * TrimStartWhiteSpaceAndPunctuation()
 * Truncate()
-* TryParseTo<T>()
+* TryParseTo\<T\>()
 * ValueOr()
