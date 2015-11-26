@@ -1,3 +1,5 @@
+[Home](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki) > String Extensions
+
 ## Requirements
 
 Make the StringExtensions library available for use:
