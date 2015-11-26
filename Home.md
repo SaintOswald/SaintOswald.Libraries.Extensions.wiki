@@ -5,4 +5,4 @@
 # Table of Contents
 
 * Quick Start Guide
-* Copyright and License
+* [Copyright and License](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki/Copyright-and-License)
