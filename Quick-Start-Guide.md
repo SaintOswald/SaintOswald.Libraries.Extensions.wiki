@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 ## Installation
 
 Install via NuGet Package Manager Console:
