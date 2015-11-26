@@ -4,5 +4,5 @@
 
 # Table of Contents
 
-* Quick Start Guide
+* [Quick Start Guide](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki/Quick-Start-Guide)
 * [Copyright and License](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki/Copyright-and-License)
