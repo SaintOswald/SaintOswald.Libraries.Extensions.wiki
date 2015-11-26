@@ -43,6 +43,32 @@ public void TestCollapseWhiteSpace()
 ```
 
 #### EverythingAfterLast()
+
+>         /// <summary>
+>         /// Returns everything after the last occurrence of the specified delimiter
+>         /// </summary>
+>         /// <param name="str">
+>         /// The string to return everything after the last occurrence of the delimiter for
+>         /// </param>
+>         /// <param name="delimiter">The delimiter to return everything after</param>
+>         /// <param name="comparisonType">
+>         /// The String Comparison Type to use (optional - defaults to StringComparison.Ordinal)
+>         /// </param>
+>         /// <returns>
+>         /// Returns everything after the last occurrence of the specified delimiter if it exists
+>         /// within the given string, otherwise returns null
+>         /// </returns>
+>         /// <exception cref="System.ArgumentException">
+>         /// Thrown when the specified delimiter is null or empty
+>         /// </exception>
+
+```c#
+public void TestEverythingAfterLast()
+{
+    AreEqual("example.com", "test@example.com".EverythingAfterLast("@"));
+}
+```
+
 #### EverythingBeforeFirst()
 #### IsNullOrEmpty()
 #### IsNullOrWhiteSpace()
