@@ -324,7 +324,7 @@ public void TestToTitleCase()
 [TestMethod]
 public void TestToTitleCaseSpecifyCulture()
 {
-    Assert.AreEqual("Ingilis Dili Danismaq Edirsiniz?", "ingilis dili danismaq edirsiniz?".ToTitleCase(new CultureInfo("az-Latn-AZ")));  // Azerbaijani
+    Assert.AreEqual("İngilis Dili Danismaq Edirsiniz?", "ingilis dili danismaq edirsiniz?".ToTitleCase(new CultureInfo("az-Latn-AZ")));  // Azerbaijani
 }
 ```
 ***
@@ -355,7 +355,7 @@ public void TestToUpperFirst()
 [TestMethod]
 public void TestToUpperSpecifyCulture()
 {
-    Assert.AreEqual("Ingilis", "ingilis".ToUpperFirst(new CultureInfo("az-Latn-AZ")));  // Azerbaijani
+    Assert.AreEqual("İngilis", "ingilis".ToUpperFirst(new CultureInfo("az-Latn-AZ")));  // Azerbaijani
 }
 ```
 ***
