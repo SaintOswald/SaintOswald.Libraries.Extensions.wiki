@@ -41,3 +41,19 @@ public void TestCollapseWhiteSpace()
     AreEqual("Test Collapse White Space", "Test\tCollapse\r\nWhite Space".CollapseWhiteSpace());
 }
 ```
+
+## EverythingAfterLast()
+## EverythingBeforeFirst()
+## IsNullOrEmpty()
+## IsNullOrWhiteSpace()
+## RemoveDiacritics()
+## Repeat()
+## ToPluralForCount()
+## ToSlug()
+## ToTitleCase()
+## ToUpperFirst()
+## TrimEndWhiteSpaceAndPunctuation()
+## TrimStartWhiteSpaceAndPunctuation()
+## Truncate()
+## TryParseTo<T>()
+## ValueOr()
