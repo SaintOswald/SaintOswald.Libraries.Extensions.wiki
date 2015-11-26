@@ -1,4 +1,4 @@
-[Home](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki) > String Extensions
+<sub>[Home](https://github.com/SaintOswald/SaintOswald.Libraries.Extensions/wiki) > String Extensions</sub>
 
 ## Requirements
 
