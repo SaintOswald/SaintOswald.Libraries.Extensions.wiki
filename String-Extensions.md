@@ -15,6 +15,7 @@ Make the StringExtensions library available for use:
 * [IsNullOrWhiteSpace(str)](#isnullorwhitespacestr)
 * [RemoveDiacritics(str)](#removediacriticsstr)
 * [Repeat(str, repetitions)](#repeatstr-repetitions)
+* [Replace(str, regex, replacement)](#replacestr-regex-replacement)
 * [ToPluralForCount(str, count, pluralForm)](#topluralforcountstr-count-pluralform)
 * [ToSlug(str)](#toslugstr)
 * [ToTitleCase(str, cultureInfo)](#totitlecasestr-cultureinfo)
@@ -208,7 +209,7 @@ public void TestRemoveDiacritics()
 
 ### Repeat(str, repetitions)
 
-/// Returns the specified string value repeated for the given number of repetitions
+Returns the specified string value repeated for the given number of repetitions
 
 | Name | Description |
 | ---- | ----------- |
@@ -229,6 +230,34 @@ The specified string repeated for the given number of repetitions
 public void TestRepeat()
 {
     Assert.AreEqual("-----", "-".Repeat(5));
+}
+```
+***
+
+### Replace(str, regex, replacement)
+
+Replaces all values matched by the specified regular expression with the given replacement
+
+| Name | Description |
+| ---- | ----------- |
+| str | *System.String*<br>The string to replace matched values for |
+| regex | *System.Text.RegularExpressions.Regex*<br>The regular expression to match the specified string against |
+| replacement | *System.String*<br> The string to replace values matched by the specified regular expression with  |
+
+
+#### Returns
+
+ The specified string with values matched by the given regular expression replaced with the replacement value 
+
+#### Exceptions
+*System.ArgumentNullException:*  Thrown when the specified replacement is null 
+
+#### Sample Usage
+```C#
+[TestMethod]
+public void TestReplace()
+{
+    Assert.AreEqual("123TestABC", "123Test123".Replace(new Regex(@"\d{3}$"), "ABC"));
 }
 ```
 ***
