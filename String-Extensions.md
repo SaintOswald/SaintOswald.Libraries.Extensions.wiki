@@ -9,8 +9,10 @@ Make the StringExtensions library available for use:
 ## Extensions
 
 * [CollapseWhiteSpace(str)](#collapsewhitespacestr)
+* [EverythingAfterFirst(str, delimiter, comparisonType)](#everythingafterfirststr-delimiter-comparisontype)
 * [EverythingAfterLast(str, delimiter, comparisonType)](#everythingafterlaststr-delimiter-comparisontype)
 * [EverythingBeforeFirst(str, delimiter, comparisonType)](#everythingbeforefirststr-delimiter-comparisontype)
+* [EverythingBeforeLast(str, delimiter, comparisonType)](#everythingbeforelaststr-delimiter-comparisontype)
 * [IsNullOrEmpty(str)](#isnulloremptystr)
 * [IsNullOrWhiteSpace(str)](#isnullorwhitespacestr)
 * [RemoveDiacritics(str)](#removediacriticsstr)
@@ -47,6 +49,42 @@ The specified string with white space collapsed
 public void TestCollapseWhiteSpace()
 {
     Assert.AreEqual("Test Collapse White Space", "Test\tCollapse\r\nWhite Space".CollapseWhiteSpace());
+}
+```
+***
+
+### EverythingAfterFirst(str, delimiter, comparisonType)
+
+Returns everything after the first occurrence of the specified delimiter
+
+| Name | Description |
+| ---- | ----------- |
+| str | *System.String*<br> The string to return everything after the first occurrence of the delimiter for  |
+| delimiter | *System.String*<br>The delimiter to return everything after |
+| comparisonType | *System.StringComparison*<br> The String Comparison Type to use (optional - defaults to StringComparison.Ordinal)  |
+
+
+#### Returns
+
+ Returns everything after the first occurrence of the specified delimiter if it exists within the given string, otherwise returns null 
+
+#### Exceptions
+*System.ArgumentException:*  Thrown when the specified delimiter is null or empty 
+
+#### Sample Usage
+```C#
+[TestMethod]
+public void TestEverythingAfterFirst()
+{
+    Assert.AreEqual("example.com", "test@example.com".EverythingAfterFirst("@"));
+}
+```
+```C#
+[TestMethod]
+public void TestEverythingAfterFirstSpecifyStringComparison()
+{
+    Assert.IsNull("test@example.com".EverythingAfterFirst("@E"));
+    Assert.AreEqual("xample.com", "test@example.com".EverythingAfterFirst("@E", StringComparison.CurrentCultureIgnoreCase));
 }
 ```
 ***
@@ -119,6 +157,42 @@ public void TestEverythingBeforeFirstSpecifyStringComparison()
 {
     Assert.IsNull("test@example.com".EverythingBeforeFirst("@E"));
     Assert.AreEqual("test", "test@example.com".EverythingBeforeFirst("@E", StringComparison.CurrentCultureIgnoreCase));
+}
+```
+***
+
+### EverythingBeforeLast(str, delimiter, comparisonType)
+
+Returns everything before the last occurrence of the specified delimiter
+
+| Name | Description |
+| ---- | ----------- |
+| str | *System.String*<br> The string to return everything before the last occurrence of the specified delimiter for  |
+| delimiter | *System.String*<br>The delimiter to return everything before |
+| comparisonType | *System.StringComparison*<br> The String Comparison Type to use (optional - defaults to StringComparison.Ordinal)  |
+
+
+#### Returns
+
+ Returns everything before the last occurrence of the specified delimiter if it exists within the given string, otherwise returns null 
+
+#### Exceptions
+*System.ArgumentException:*  Thrown when the specified delimiter is null or empty 
+
+#### Sample Usage
+```C#
+[TestMethod]
+public void TestEverythingBeforeLast()
+{
+    Assert.AreEqual("test", "test@example.com".EverythingBeforeLast("@"));
+}
+```
+```C#
+[TestMethod]
+public void TestEverythingBeforeLastSpecifyStringComparison()
+{
+    Assert.IsNull("test@example.com".EverythingBeforeLast("E"));
+    Assert.AreEqual("test@exampl", "test@example.com".EverythingBeforeLast("E", StringComparison.CurrentCultureIgnoreCase));
 }
 ```
 ***
